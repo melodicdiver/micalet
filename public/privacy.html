@@ -113,7 +113,7 @@
     <!-- SPANISH CONTENT -->
     <div id="content-es">
       <h1>Política de Privacidad</h1>
-      <div class="updated">Última actualización: 17 de noviembre de 2026</div>
+      <div class="updated">Última actualización: 7 de diciembre de 2026</div>
 
       <p>Esta Política de Privacidad describe cómo la aplicación móvil <strong>Micalet</strong> (distribuida bajo el identificador de paquete <code>com.micalet.app</code>, en adelante «la Aplicación») trata la información técnica y de uso cuando usted la utiliza. Nos comprometemos a proteger su privacidad de acuerdo con el <strong>Reglamento General de Protección de Datos (RGPD / GDPR - UE 2016/679)</strong> y la <strong>Ley Orgánica 3/2018 (LOPDGDD)</strong> de España.</p>
 
@@ -139,29 +139,45 @@
         <li>Preferencia de aspecto visual (tema Claro, Oscuro o Automático del sistema).</li>
         <li>Preferencia de visualización de noticias (Solo texto, Compacto o Grande).</li>
         <li>Municipio seleccionado para el informe meteorológico (Valencia, Sagunto, Gandía, Cullera o Alzira).</li>
-        <li>Filtros y selección de fuentes informativas activas.</li>
+        <li>Filtros y selección de fuentes informativas, categorías de noticias y categorías de eventos activas.</li>
+        <li>Preferencias de notificaciones opcionales y aplicación de mapas preferida (Apple Maps o Google Maps).</li>
         <li>Preferencia de tamaño de tipografía y ajuste de respuesta háptica.</li>
-        <li>Caché temporal y offline de titulares, previsiones meteorológicas y agenda de eventos para permitir una navegación fluida, soportar el modo avión y ahorrar consumo de datos móviles.</li>
+        <li>Caché temporal y offline de titulares, previsiones meteorológicas, cartelera de cine y agenda de eventos para permitir una navegación fluida, soportar el modo avión y ahorrar consumo de datos móviles.</li>
       </ul>
       <p>Estos datos se almacenan exclusivamente en su dispositivo y se eliminan al desinstalar la Aplicación o borrar sus datos de almacenamiento local.</p>
 
-      <h2>3. Servicios de terceros y conexiones de red</h2>
-      <p>Para proporcionar información de actualidad en tiempo real, la Aplicación consulta servicios externos públicos que reciben datos técnicos estándar de conexión HTTP (como la dirección IP y cabeceras de protocolo):</p>
+      <h2>3. Permisos opcionales del dispositivo (Calendario y Mapas)</h2>
+      <p>Determinadas funciones de comodidad solicitan permisos puntuales únicamente cuando el usuario los invoca de forma explícita:</p>
       <ul>
-        <li><strong>Meteorología y Observaciones en Tiempo Real:</strong> Consultas a la API de <em>Open-Meteo</em> e informes meteorológicos de estaciones aeronáuticas públicas oficiales (METAR / NOAA Aviation Weather Center para el Aeropuerto de Valencia LEVC / Manises y aeródromos del entorno). No se recopilan ni transmiten datos personales ni coordenadas identificativas.</li>
-        <li><strong>Noticias y Actualidad Local:</strong> Se consultan canales RSS públicos de 6 medios informativos valencianos: <em>À Punt</em>, <em>elDiario.es CV</em>, <em>Las Provincias</em>, <em>Levante-EMV</em>, <em>Superdeporte</em> y <em>València Extra</em>. Al pulsar sobre una noticia para leer el artículo completo, el usuario accede a la web oficial del medio editor mediante navegador integrado o externo, rigiéndose por la política de privacidad de cada medio.</li>
-        <li><strong>Agenda y Eventos Culturales:</strong> Datos públicos de actividades culturales y de ocio servidos a través de GitHub Pages.</li>
+        <li><strong>Calendario (solo escritura):</strong> Cuando pulsa «Añadir al calendario» en un evento, partido o sesión de cine, la Aplicación solicita permiso de escritura en el calendario del sistema exclusivamente para crear esa cita en su dispositivo. La Aplicación nunca lee, consulta ni transmite el contenido existente de su calendario.</li>
+        <li><strong>Mapas:</strong> Al consultar cómo llegar a un recinto o cine, la Aplicación abre la dirección pública del lugar en la app de mapas elegida por el usuario (Apple Maps o Google Maps) sin recopilar su ubicación personal.</li>
       </ul>
 
-      <h2>4. Métricas de Uso y Análisis (Google Analytics 4)</h2>
-      <p>Con el objetivo exclusivo de evaluar la estabilidad de la Aplicación, optimizar el rendimiento técnico y comprender de forma agregada el uso de las distintas funcionalidades, la Aplicación envía eventos anónimos de telemetría técnica a través del protocolo de medición de <strong>Google Analytics 4 (Google LLC)</strong>.</p>
+      <h2>4. Notificaciones Push Opcionales (Firebase Cloud Messaging / APNs)</h2>
+      <p>La Aplicación ofrece avisos y resúmenes voluntarios (<em>Resumen de mañana</em>, <em>Planes del finde</em> y <em>Alertas del tiempo</em> basadas en lluvia intensa y avisos oficiales de AEMET). Estas notificaciones están desactivadas hasta que el usuario concede permiso expreso en el sistema operativo.</p>
       <ul>
-        <li><strong>Información procesada:</strong> Pantallas y secciones consultadas, tiempo estimado de permanencia por sección y categoría, interacciones técnicas agregadas (despliegue de tarjetas de noticias, lectura de artículos en web original, enlaces externos de eventos o venta de entradas, municipio meteorológico consultado, modo visual y formato de tarjeta seleccionado), modelo general de dispositivo, versión del sistema operatico y registros anónimos de estabilidad.</li>
-        <li><strong>Sin información de identificación personal (Sin PII):</strong> Los eventos se asocian únicamente a un identificador seudónimo de instalación aleatorio de 32 caracteres hexadecimales (<code>app_instance_id</code>) generado localmente en el dispositivo y a un contador secuencial de sesión. En ningún caso se recopilan nombres, correos electrónicos, números de teléfono ni identificadores de publicidad. Las direcciones IP son procesadas de forma efímera para geolocalización regional agregada (Comunitat Valenciana / España) y son enmascaradas y anonimizadas automáticamente por los servidores de Google antes de su registro.</li>
+        <li><strong>Datos técnicos tratados:</strong> Para entregar las notificaciones a través de <strong>Firebase Cloud Messaging (Google LLC)</strong> y <strong>Apple Push Notification service (APNs)</strong>, la Aplicación genera un token técnico anónimo de registro del dispositivo (identificador de dispositivo / instalación) y lo suscribe únicamente a canales temáticos anónimos según las alertas e idioma elegidos (por ejemplo, <code>morning_brief_es</code>, <code>weekend_es</code> o <code>weather_alerts_es</code>).</li>
+        <li><strong>Sin vinculación personal ni seguimiento publicitario:</strong> El token de notificación no se vincula a su nombre, correo electrónico ni identidad personal, no se utiliza para publicidad ni seguimiento entre aplicaciones y no se almacena en ninguna base de datos de usuarios propia del desarrollador.</li>
+        <li><strong>Control total:</strong> Puede activar o desactivar cada tipo de aviso en cualquier momento desde los Ajustes de la Aplicación o revocar el permiso de notificaciones desde los ajustes de iOS o Android, lo que cancela automáticamente la suscripción a dichos canales.</li>
+      </ul>
+
+      <h2>5. Servicios de terceros y conexiones de red</h2>
+      <p>Para proporcionar información de actualidad en tiempo real, la Aplicación consulta servicios externos públicos que reciben datos técnicos estándar de conexión HTTP (como la dirección IP y cabeceras de protocolo):</p>
+      <ul>
+        <li><strong>Meteorología y Observaciones en Tiempo Real:</strong> Consultas a la API de <em>Open-Meteo</em>, informes de estaciones aeronáuticas públicas oficiales (METAR / NOAA Aviation Weather Center para el Aeropuerto de Valencia LEVC / Manises y aeródromos del entorno) y avisos meteorológicos públicos de <em>AEMET</em>. No se recopilan ni transmiten datos personales ni coordenadas identificativas.</li>
+        <li><strong>Noticias y Actualidad Local:</strong> Se consultan canales RSS públicos de 6 medios informativos valencianos: <em>À Punt</em>, <em>elDiario.es CV</em>, <em>Las Provincias</em>, <em>Levante-EMV</em>, <em>Superdeporte</em> y <em>València Extra</em>. Al pulsar sobre una noticia para leer el artículo completo, el usuario accede a la web oficial del medio editor mediante navegador integrado o externo, rigiéndose por la política de privacidad de cada medio.</li>
+        <li><strong>Agenda, Cartelera de Cine y Eventos:</strong> Datos públicos de cartelera de cine, actividades culturales, conciertos y calendario deportivo servidos a través de GitHub Pages.</li>
+      </ul>
+
+      <h2>6. Métricas de Uso y Análisis (Firebase Analytics / Google Analytics 4)</h2>
+      <p>Con el objetivo exclusivo de evaluar la estabilidad de la Aplicación, optimizar el rendimiento técnico y comprender de forma agregada el uso de las distintas funcionalidades, la Aplicación envía eventos anónimos de telemetría técnica mediante <strong>Firebase Analytics / Google Analytics 4 (Google LLC)</strong>.</p>
+      <ul>
+        <li><strong>Información procesada:</strong> Pantallas y secciones consultadas, tiempo estimado de permanencia por sección y categoría, interacciones técnicas agregadas (despliegue de tarjetas de noticias, lectura de artículos en web original, enlaces externos de eventos, cines o venta de entradas, municipio meteorológico consultado, modo visual, formato de tarjeta y estado agregado de preferencias de avisos), modelo general de dispositivo, versión del sistema operativo y registros anónimos de estabilidad.</li>
+        <li><strong>Sin información de identificación personal (Sin PII):</strong> Los eventos se asocian únicamente a un identificador seudónimo de instalación aleatorio (<code>app_instance_id</code>) generado localmente en el dispositivo y a un contador secuencial de sesión. En ningún caso se recopilan nombres, correos electrónicos, números de teléfono ni identificadores de publicidad. Las direcciones IP son procesadas de forma efímera para geolocalización regional agregada (Comunitat Valenciana / España) y son enmascaradas y anonimizadas automáticamente por los servidores de Google antes de su registro.</li>
         <li>Para conocer más información sobre las prácticas de privacidad de Google, consulte la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.</li>
       </ul>
 
-      <h2>5. Asistencia Técnica y Diagnóstico Voluntario por Correo Electrónico</h2>
+      <h2>7. Asistencia Técnica y Diagnóstico Voluntario por Correo Electrónico</h2>
       <p>Cuando el usuario utiliza la opción de «Contacto» en los Ajustes de la Aplicación para enviar sugerencias o reportar incidencias:</p>
       <ul>
         <li>La Aplicación redacta un borrador en el cliente de correo predeterminado del dispositivo (como Apple Mail o Gmail) con información técnica básica de diagnóstico (modelo de dispositivo, versión del sistema operativo, resolución de pantalla y fuentes de noticias activas).</li>
@@ -169,17 +185,17 @@
         <li>La información recibida por correo electrónico se emplea única y confidencialmente para resolver la consulta o incidencia técnica planteada.</li>
       </ul>
 
-      <h2>6. Derechos del Usuario (RGPD)</h2>
+      <h2>8. Derechos del Usuario (RGPD)</h2>
       <p>Dado que no conservamos registros personales ni perfiles de usuario en servidores propios, sus preferencias se encuentran bajo su control directo en el dispositivo y pueden eliminarse desinstalando la Aplicación o borrando sus datos locales. Para cualquier duda o para ejercer sus derechos de acceso, rectificación o supresión, puede contactar con nosotros en: <a href="mailto:micalet.app@gmail.com">micalet.app@gmail.com</a>.</p>
 
-      <h2>7. Actualizaciones de esta Política</h2>
+      <h2>9. Actualizaciones de esta Política</h2>
       <p>Cualquier actualización de esta política se publicará en esta misma página con indicación de la fecha de última revisión.</p>
     </div>
 
     <!-- VALENCIAN CONTENT -->
     <div id="content-va" style="display: none;">
       <h1>Política de Privacitat</h1>
-      <div class="updated">Última actualització: 17 de novembre de 2026</div>
+      <div class="updated">Última actualització: 7 de desembre de 2026</div>
 
       <p>Aquesta Política de Privacitat descriu com l'aplicació mòbil <strong>Micalet</strong> (distribuïda sota l'identificador de paquet <code>com.micalet.app</code>, en endavant «l'Aplicació») tracta la informació tècnica i d'ús quan vosté la utilitza. Ens comprometem a protegir la seua privacitat d'acord amb el <strong>Reglament General de Protecció de Dades (RGPD / GDPR - UE 2016/679)</strong> i la <strong>Llei Orgànica 3/2018 (LOPDGDD)</strong> d'Espanya.</p>
 
@@ -205,29 +221,45 @@
         <li>Preferència d'aspecte visual (tema Clar, Fosc o Automàtic del sistema).</li>
         <li>Preferència de visualització de notícies (Només text, Compacte o Gran).</li>
         <li>Municipi seleccionat per a l'informe meteorològic (València, Sagunt, Gandia, Cullera o Alzira).</li>
-        <li>Filtres i selecció de fonts informatives actives.</li>
-        <li>Preferència de grandària de tipografia i ajust de resposta hàptica.</li>
-        <li>Memòria cau temporal i fora de línia de titulars, previsions meteorològiques i agenda d'esdeveniments per a permetre una navegació fluida, suportar el mode avió i estalviar consum de dades mòbils.</li>
+        <li>Filtres i selecció de fonts informatives, categories de notícies i categories d'esdeveniments actives.</li>
+        <li>Preferències de notificacions opcionals i aplicació de mapes preferida (Apple Maps o Google Maps).</li>
+        <li>Preferència de mida del text i ajust de vibració hàptica.</li>
+        <li>Memòria cau temporal i fora de línia de titulars, previsions de l'oratge, cartellera de cinema i agenda d'esdeveniments per a permetre una navegació fluida, suportar el mode avió i estalviar consum de dades mòbils.</li>
       </ul>
       <p>Aquestes dades s'emmagatzemen exclusivament en el seu dispositiu i s'eliminen en desinstal·lar l'Aplicació o esborrar les seues dades d'emmagatzematge local.</p>
 
-      <h2>3. Serveis de tercers i connexions de xarxa</h2>
-      <p>Per a proporcionar informació d'actualitat en temps real, l'Aplicació consulta serveis externs públics que reben dades tècniques estàndard de connexió HTTP (com l'adreça IP i capçaleres de protocol):</p>
+      <h2>3. Permisos opcionals del dispositiu (Calendari i Mapes)</h2>
+      <p>Determinades funcions de comoditat sol·liciten permisos puntuals únicament quan l'usuari els invoca de manera explícita:</p>
       <ul>
-        <li><strong>Meteorologia i Observacions en Temps Real:</strong> Consultes a l'API d'<em>Open-Meteo</em> i informes meteorològics d'estacions aeronàutiques públiques oficials (METAR / NOAA Aviation Weather Center per a l'Aeroport de València LEVC / Manises i aeròdroms de l'entorn). No es recopilen ni transmeten dades personals ni coordenades identificatives.</li>
-        <li><strong>Notícies i Actualitat Local:</strong> Es consulten canals RSS públics de 6 mitjans informatius valencians: <em>À Punt</em>, <em>elDiario.es CV</em>, <em>Las Provincias</em>, <em>Levante-EMV</em>, <em>Superdeporte</em> i <em>València Extra</em>. En prémer sobre una notícia per a llegir l'article complet, l'usuari accedeix al web oficial del mitjà editor mitjançant navegador integrat o extern, regint-se per la política de privacitat de cada mitjà.</li>
-        <li><strong>Agenda i Esdeveniments Culturals:</strong> Dades públiques d'activitats culturals i d'oci servides a través de GitHub Pages.</li>
+        <li><strong>Calendari (només escriptura):</strong> Quan prem «Afegir al calendari» en un esdeveniment, partit o sessió de cinema, l'Aplicació sol·licita permís d'escriptura al calendari del sistema exclusivament per a crear eixa cita al seu dispositiu. L'Aplicació mai llig, consulta ni transmet el contingut existent del seu calendari.</li>
+        <li><strong>Mapes:</strong> En consultar com arribar a un recinte o cinema, l'Aplicació obri l'adreça pública del lloc en l'app de mapes triada per l'usuari (Apple Maps o Google Maps) sense recopilar la seua ubicació personal.</li>
       </ul>
 
-      <h2>4. Mètriques d'Ús i Anàlisi (Google Analytics 4)</h2>
-      <p>Amb l'objectiu exclusiu d'avaluar l'estabilitat de l'Aplicació, optimitzar el rendiment tècnic i comprendre de manera agregada l'ús de les diferents funcionalitats, l'Aplicació envia esdeveniments anònims de telemetria tècnica a través del protocol de mesurament de <strong>Google Analytics 4 (Google LLC)</strong>.</p>
+      <h2>4. Notificacions Push Opcionals (Firebase Cloud Messaging / APNs)</h2>
+      <p>L'Aplicació oferix avisos i resums voluntaris (<em>Resum del matí</em>, <em>Plans del cap de setmana</em> i <em>Alertes de l'oratge</em> basades en pluja intensa i avisos oficials d'AEMET). Estes notificacions estan desactivades fins que l'usuari concedix permís exprés en el sistema operatiu.</p>
       <ul>
-        <li><strong>Informació processada:</strong> Pantalles i seccions consultades, temps estimat de permanència per secció i categoria, interaccions tècniques agregades (desplegament de targetes de notícies, lectura d'articles en web original, enllaços externs d'esdeveniments o venda d'entrades, municipi meteorològic consultat, mode visual i format de targeta seleccionat), model general de dispositiu, versió del sistema operatiu i registres anònims d'estabilitat.</li>
-        <li><strong>Sense informació d'identificació personal (Sense PII):</strong> Els esdeveniments s'associen únicament a un identificador pseudònim d'instal·lació aleatori de 32 caràcters見 (<code>app_instance_id</code>) generat localment en el dispositiu i a un comptador seqüencial de sessió. En cap cas es recopilen noms, correus electrònics, números de telèfon ni identificadors de publicitat. Les adreces IP són processades de manera efímera per a geolocalització regional agregada (Comunitat Valenciana / Espanya) i són emmascarades i anonimizades automàticament pels servidors de Google abans del seu registre.</li>
+        <li><strong>Dades tècniques tractades:</strong> Per a entregar les notificacions a través de <strong>Firebase Cloud Messaging (Google LLC)</strong> i <strong>Apple Push Notification service (APNs)</strong>, l'Aplicació genera un token tècnic anònim de registre del dispositiu (identificador de dispositiu / instal·lació) i el subscriu únicament a canals temàtics anònims segons les alertes i l'idioma triats (per exemple, <code>morning_brief_va</code>, <code>weekend_va</code> o <code>weather_alerts_va</code>).</li>
+        <li><strong>Sense vinculació personal ni seguiment publicitari:</strong> El token de notificació no es vincula al seu nom, correu electrònic ni identitat personal, no s'utilitza per a publicitat ni seguiment entre aplicacions i no s'emmagatzema en cap base de dades d'usuaris pròpia del desenvolupador.</li>
+        <li><strong>Control total:</strong> Pot activar o desactivar cada tipus d'avís en qualsevol moment des dels Ajustos de l'Aplicació o revocar el permís de notificacions des dels ajustos d'iOS o Android, la qual cosa cancel·la automàticament la subscripció a estos canals.</li>
+      </ul>
+
+      <h2>5. Serveis de tercers i connexions de xarxa</h2>
+      <p>Per a proporcionar informació d'actualitat en temps real, l'Aplicació consulta serveis externs públics que reben dades tècniques estàndard de connexió HTTP (com l'adreça IP i capçaleres de protocol):</p>
+      <ul>
+        <li><strong>Meteorologia i Observacions en Temps Real:</strong> Consultes a l'API d'<em>Open-Meteo</em>, informes d'estacions aeronàutiques públiques oficials (METAR / NOAA Aviation Weather Center per a l'Aeroport de València LEVC / Manises i aeròdroms de l'entorn) i avisos meteorològics públics d'<em>AEMET</em>. No es recopilen ni transmeten dades personals ni coordenades identificatives.</li>
+        <li><strong>Notícies i Actualitat Local:</strong> Es consulten canals RSS públics de 6 mitjans informatius valencians: <em>À Punt</em>, <em>elDiario.es CV</em>, <em>Las Provincias</em>, <em>Levante-EMV</em>, <em>Superdeporte</em> i <em>València Extra</em>. En prémer sobre una notícia per a llegir l'article complet, l'usuari accedix al web oficial del mitjà editor mitjançant navegador integrat o extern, regint-se per la política de privacitat de cada mitjà.</li>
+        <li><strong>Agenda, Cartellera de Cinema i Esdeveniments:</strong> Dades públiques de cartellera de cinema, activitats culturals, concerts i calendari esportiu servides a través de GitHub Pages.</li>
+      </ul>
+
+      <h2>6. Mètriques d'Ús i Anàlisi (Firebase Analytics / Google Analytics 4)</h2>
+      <p>Amb l'objectiu exclusiu d'avaluar l'estabilitat de l'Aplicació, optimitzar el rendiment tècnic i comprendre de manera agregada l'ús de les diferents funcionalitats, l'Aplicació envia esdeveniments anònims de telemetria tècnica mitjançant <strong>Firebase Analytics / Google Analytics 4 (Google LLC)</strong>.</p>
+      <ul>
+        <li><strong>Informació processada:</strong> Pantalles i seccions consultades, temps estimat de permanència per secció i categoria, interaccions tècniques agregades (desplegament de targetes de notícies, lectura d'articles en web original, enllaços externs d'esdeveniments, cinemes o venda d'entrades, municipi meteorològic consultat, mode visual, format de targeta i estat agregat de preferències d'avisos), model general de dispositiu, versió del sistema operatiu i registres anònims d'estabilitat.</li>
+        <li><strong>Sense informació d'identificació personal (Sense PII):</strong> Els esdeveniments s'associen únicament a un identificador pseudònim d'instal·lació aleatori (<code>app_instance_id</code>) generat localment en el dispositiu i a un comptador seqüencial de sessió. En cap cas es recopilen noms, correus electrònics, números de telèfon ni identificadors de publicitat. Les adreces IP són processades de manera efímera per a geolocalització regional agregada (Comunitat Valenciana / Espanya) i són emmascarades i anonimitzades automàticament pels servidors de Google abans del seu registre.</li>
         <li>Per a conéixer més informació sobre les pràctiques de privacitat de Google, consulte la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacitat de Google</a>.</li>
       </ul>
 
-      <h2>5. Assistència Tècnica i Diagnòstic Voluntari per Correu Electrònic</h2>
+      <h2>7. Assistència Tècnica i Diagnòstic Voluntari per Correu Electrònic</h2>
       <p>Quan l'usuari utilitza l'opció de «Contacte» en els Ajustos de l'Aplicació per a enviar suggeriments o reportar incidències:</p>
       <ul>
         <li>L'Aplicació redacta un esborrany en el client de correu predeterminat del dispositiu (com Apple Mail o Gmail) amb informació tècnica bàsica de diagnòstic (model de dispositiu, versió del sistema operatiu, resolució de pantalla i fonts de notícies actives).</li>
@@ -235,17 +267,17 @@
         <li>La informació rebuda per correu electrònic s'empra única i confidencialment per a resoldre la consulta o incidència tècnica plantejada.</li>
       </ul>
 
-      <h2>6. Drets de l'Usuari (RGPD)</h2>
+      <h2>8. Drets de l'Usuari (RGPD)</h2>
       <p>Atés que no conservem registres personals ni perfils d'usuari en servidors propis, les seues preferències es troben sota el seu control directe en el dispositiu i poden eliminar-se desinstal·lant l'Aplicació o esborrant les seues dades locals. Per a qualsevol dubte o per a exercir els seus drets d'accés, rectificació o supressió, pot contactar amb nosaltres en: <a href="mailto:micalet.app@gmail.com">micalet.app@gmail.com</a>.</p>
 
-      <h2>7. Actualitzacions d'aquesta Política</h2>
+      <h2>9. Actualitzacions d'aquesta Política</h2>
       <p>Qualsevol actualització d'aquesta política es publicarà en aquesta mateixa pàgina amb indicació de la data d'última revisió.</p>
     </div>
 
     <!-- ENGLISH CONTENT -->
     <div id="content-en" style="display: none;">
       <h1>Privacy Policy</h1>
-      <div class="updated">Last updated: November 17, 2026</div>
+      <div class="updated">Last updated: December 7, 2026</div>
 
       <p>This Privacy Policy explains how the <strong>Micalet</strong> mobile application (distributed under package identifier <code>com.micalet.app</code>, hereinafter referred to as "the App") processes technical and usage information. We are committed to protecting your privacy in full compliance with the <strong>General Data Protection Regulation (GDPR - EU 2016/679)</strong> and the Spanish <strong>Organic Law 3/2018 (LOPDGDD)</strong>.</p>
 
@@ -271,29 +303,45 @@
         <li>Appearance theme preference (Light, Dark, or System default).</li>
         <li>News card presentation layout (Text only, Compact, or Large).</li>
         <li>Selected municipality for weather forecasts (Valencia, Sagunto, Gandía, Cullera, or Alzira).</li>
-        <li>Active news feed outlet selections and category filters.</li>
+        <li>Active news outlet selections, news category filters, and event category filters.</li>
+        <li>Optional notification preferences and preferred maps application (Apple Maps or Google Maps).</li>
         <li>Font scale preferences and haptic feedback settings.</li>
-        <li>Temporary offline cache of headlines, weather forecasts, and cultural events to provide instant browsing, support airplane mode, and minimize mobile data consumption.</li>
+        <li>Temporary offline cache of headlines, weather forecasts, cinema showtimes, and cultural events to provide instant browsing, support airplane mode, and minimize mobile data consumption.</li>
       </ul>
       <p>This data is stored solely on your device and is removed when you uninstall the App or clear local application data.</p>
 
-      <h2>3. Third-Party Services and Network Requests</h2>
-      <p>To provide real-time updates, the App connects to external public services that receive standard technical HTTP connection metadata (such as IP address and protocol headers):</p>
+      <h2>3. Optional Device Permissions (Calendar and Maps)</h2>
+      <p>Certain convenience features request permissions only when explicitly triggered by you:</p>
       <ul>
-        <li><strong>Weather Forecasts and Live Observations:</strong> Requests to the <em>Open-Meteo</em> API and official automated aeronautical observation stations (METAR / NOAA Aviation Weather Center for Valencia Airport LEVC / Manises and regional airfields). No personal data or identifiable coordinates are collected.</li>
-        <li><strong>Local News and Headlines:</strong> Aggregated from public RSS feeds of 6 Valencian media outlets: <em>À Punt</em>, <em>elDiario.es CV</em>, <em>Las Provincias</em>, <em>Levante-EMV</em>, <em>Superdeporte</em>, and <em>València Extra</em>. When tapping an article to read the full story, users navigate to the publisher's official website, governed by that publisher's privacy policy.</li>
-        <li><strong>Cultural Agenda and Events:</strong> Public leisure activities and cultural event data served via GitHub Pages.</li>
+        <li><strong>Calendar (write-only):</strong> When you tap "Add to Calendar" on an event, sports match, or cinema screening, the App requests write-only permission solely to save that specific entry to your device's calendar. The App never reads, queries, or transmits your existing calendar contents.</li>
+        <li><strong>Maps:</strong> When requesting directions to a venue or cinema, the App opens the venue's public address in your chosen maps app (Apple Maps or Google Maps) without collecting your personal location.</li>
       </ul>
 
-      <h2>4. Usage Metrics and Analytics (Google Analytics 4)</h2>
-      <p>For the sole purpose of evaluating application stability, diagnosing technical issues, and understanding aggregate feature adoption, the App transmits anonymous telemetry events via the <strong>Google Analytics 4 (Google LLC)</strong> Measurement Protocol.</p>
+      <h2>4. Optional Push Notifications (Firebase Cloud Messaging / APNs)</h2>
+      <p>The App offers voluntary alerts and briefings (<em>Morning briefing</em>, <em>Weekend plans</em>, and <em>Weather alerts</em> covering heavy rain and official AEMET warnings). Notifications remain off unless you explicitly grant OS permission.</p>
       <ul>
-        <li><strong>Processed Information:</strong> Screens and sections viewed, aggregate duration spent per section and category, generic feature interactions (unfolding news cards, reading full articles at original publishers, event ticketing or map link taps, weather municipality checks, language toggles, theme and card layout options), general device hardware model, operating system version, and anonymous technical stability metrics.</li>
-        <li><strong>No Personally Identifiable Information (No PII):</strong> Events are linked solely to a pseudonymous, random 32-hex installation identifier (<code>app_instance_id</code>) generated locally upon installation and a sequential session counter. We never collect or associate names, emails, phone numbers, or advertising identifiers with analytics. IP addresses are processed transiently for regional demographic aggregation (Valencian Community / Spain) and are masked and anonymized by Google servers before storage.</li>
+        <li><strong>Technical data processed:</strong> To deliver push notifications through <strong>Firebase Cloud Messaging (Google LLC)</strong> and <strong>Apple Push Notification service (APNs)</strong>, the App generates an anonymous device push registration token (Device ID / Firebase Installation ID) and subscribes it strictly to anonymous topic channels based on your chosen alert types and interface language (for example, <code>morning_brief_en</code>, <code>weekend_en</code>, or <code>weather_alerts_en</code>).</li>
+        <li><strong>Not linked to your identity &amp; no tracking:</strong> Push tokens are never linked to your name, email, or personal identity, are not used for advertising or cross-app tracking, and are not stored in any proprietary developer user database.</li>
+        <li><strong>Full user control:</strong> You can enable or disable individual notification types at any time in App Settings, or revoke permission in iOS/Android system settings, which automatically unsubscribes your device from all topics.</li>
+      </ul>
+
+      <h2>5. Third-Party Services and Network Requests</h2>
+      <p>To provide real-time updates, the App connects to external public services that receive standard technical HTTP connection metadata (such as IP address and protocol headers):</p>
+      <ul>
+        <li><strong>Weather Forecasts and Live Observations:</strong> Requests to the <em>Open-Meteo</em> API, official automated aeronautical observation stations (METAR / NOAA Aviation Weather Center for Valencia Airport LEVC / Manises and regional airfields), and public weather warnings from <em>AEMET</em>. No personal data or identifiable coordinates are collected.</li>
+        <li><strong>Local News and Headlines:</strong> Aggregated from public RSS feeds of 6 Valencian media outlets: <em>À Punt</em>, <em>elDiario.es CV</em>, <em>Las Provincias</em>, <em>Levante-EMV</em>, <em>Superdeporte</em>, and <em>València Extra</em>. When tapping an article to read the full story, users navigate to the publisher's official website, governed by that publisher's privacy policy.</li>
+        <li><strong>Cultural Agenda, Cinema Listings, and Events:</strong> Public cinema showtimes, leisure activities, cultural events, and sports fixture data served via GitHub Pages.</li>
+      </ul>
+
+      <h2>6. Usage Metrics and Analytics (Firebase Analytics / Google Analytics 4)</h2>
+      <p>For the sole purpose of evaluating application stability, diagnosing technical issues, and understanding aggregate feature adoption, the App transmits anonymous telemetry events via <strong>Firebase Analytics / Google Analytics 4 (Google LLC)</strong>.</p>
+      <ul>
+        <li><strong>Processed Information:</strong> Screens and sections viewed, aggregate duration spent per section and category, generic feature interactions (unfolding news cards, reading full articles at original publishers, event, cinema, or ticketing link taps, weather municipality checks, language toggles, theme and card layout options, and aggregate notification preference states), general device hardware model, operating system version, and anonymous technical stability metrics.</li>
+        <li><strong>No Personally Identifiable Information (No PII):</strong> Events are linked solely to a pseudonymous, random installation identifier (<code>app_instance_id</code>) generated locally upon installation and a sequential session counter. We never collect or associate names, emails, phone numbers, or advertising identifiers with analytics. IP addresses are processed transiently for regional demographic aggregation (Valencian Community / Spain) and are masked and anonymized by Google servers before storage.</li>
         <li>To review Google's privacy policies, visit <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
       </ul>
 
-      <h2>5. Voluntary Technical Support Diagnostics</h2>
+      <h2>7. Voluntary Technical Support Diagnostics</h2>
       <p>When you choose to contact us using the "Contact" option in the App Settings to submit feedback or report an issue:</p>
       <ul>
         <li>The App prepares a draft in your preferred email client (such as Apple Mail or Gmail) pre-populated with diagnostic details (device model, operating system version, screen resolution, and active news sources).</li>
@@ -301,10 +349,10 @@
         <li>Data received through support inquiries is used solely and confidentially to investigate the reported technical issue and provide customer assistance.</li>
       </ul>
 
-      <h2>6. Your Rights (GDPR)</h2>
+      <h2>8. Your Rights (GDPR)</h2>
       <p>Because we do not store personal profiles or accounts on remote servers, your preferences remain under your direct control on your device and can be cleared at any time by clearing application storage or uninstalling the App. For any privacy inquiries or to exercise your statutory rights, please contact: <a href="mailto:micalet.app@gmail.com">micalet.app@gmail.com</a>.</p>
 
-      <h2>7. Changes to this Policy</h2>
+      <h2>9. Changes to this Policy</h2>
       <p>We may update this Privacy Policy periodically. Any revisions will be published on this page with an updated revision date.</p>
     </div>
 
@@ -320,19 +368,20 @@
 
   <script>
     function switchLanguage(lang) {
-      document.getElementById('content-es').style.display = lang === 'es' ? 'block' : 'none';
-      document.getElementById('content-va').style.display = lang === 'va' ? 'block' : 'none';
-      document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
-      document.getElementById('btn-es').className = 'lang-btn' + (lang === 'es' ? ' active' : '');
-      document.getElementById('btn-va').className = 'lang-btn' + (lang === 'va' ? ' active' : '');
-      document.getElementById('btn-en').className = 'lang-btn' + (lang === 'en' ? ' active' : '');
-      document.documentElement.lang = lang;
+      const normalized = lang === 'ca' ? 'va' : lang;
+      document.getElementById('content-es').style.display = normalized === 'es' ? 'block' : 'none';
+      document.getElementById('content-va').style.display = normalized === 'va' ? 'block' : 'none';
+      document.getElementById('content-en').style.display = normalized === 'en' ? 'block' : 'none';
+      document.getElementById('btn-es').className = 'lang-btn' + (normalized === 'es' ? ' active' : '');
+      document.getElementById('btn-va').className = 'lang-btn' + (normalized === 'va' ? ' active' : '');
+      document.getElementById('btn-en').className = 'lang-btn' + (normalized === 'en' ? ' active' : '');
+      document.documentElement.lang = normalized === 'va' ? 'ca' : normalized;
     }
 
     (function() {
       const params = new URLSearchParams(window.location.search);
       const urlLang = params.get('lang') || (window.location.hash ? window.location.hash.replace('#', '') : '');
-      if (urlLang === 'va' || urlLang === 'en' || urlLang === 'es') {
+      if (urlLang === 'va' || urlLang === 'ca' || urlLang === 'en' || urlLang === 'es') {
         switchLanguage(urlLang);
       }
     })();
